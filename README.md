@@ -1,14 +1,14 @@
 # ⚔️ GitQuest
 
-### 🧙 Onish — Level 66
+### 🧙 Onish — Level 67
 
-**XP:** `6575`
+**XP:** `6675`
 
 `███████░░░`
 
-**💰 Gold:** 5275
+**💰 Gold:** 5335
 
-**🔥 Current Streak:** 2 days
+**🔥 Current Streak:** 3 days
 
 ---
 
@@ -16,8 +16,8 @@
 
 | Statistic | Value |
 |---|---:|
-| ⚔️ Quests Completed | 72 |
-| 📅 Active Days | 72 |
+| ⚔️ Quests Completed | 73 |
+| 📅 Active Days | 73 |
 | 🌙 Rest Days | 24 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
@@ -30,7 +30,7 @@
 
 ### 👹 Dependency Demon
 
-HP: `888/1000`
+HP: `838/1000`
 
 `████████░░`
 
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-11-29 — 🧪 Testing Challenge (+100 XP)
 - 2026-11-28 — 🎁 Treasure Found (+50 XP)
 - 2026-11-27 — 🎁 Treasure Found (+50 XP)
 - 2026-11-26 — 🌙 Rest Day
 - 2026-11-25 — ⚡ Speed Trial (+125 XP)
-- 2026-11-24 — 🌙 Rest Day
 
 ---
 

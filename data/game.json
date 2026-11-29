@@ -2,18 +2,18 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 66,
-    "xp": 6575,
-    "gold": 5275,
-    "streak": 2,
-    "days_active": 72,
+    "level": 67,
+    "xp": 6675,
+    "gold": 5335,
+    "streak": 3,
+    "days_active": 73,
     "days_skipped": 24,
-    "quests_completed": 72
+    "quests_completed": 73
   },
   "attributes": {
     "strength": 15,
     "intelligence": 1,
-    "defense": 19,
+    "defense": 20,
     "speed": 15,
     "knowledge": 27
   },
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 112
+    "boss_damage": 162
   },
   "inventory": [
     {
@@ -1067,13 +1067,24 @@
       "boss_damage": 25,
       "attribute": "knowledge",
       "treasure": "💎 Git Crystal"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "active",
+      "event": "🧪 Testing Challenge",
+      "type": null,
+      "description": "A Test Zombie appeared in the testing caverns.",
+      "xp": 100,
+      "gold": 60,
+      "boss_damage": 50,
+      "attribute": "defense"
     }
   ],
   "boss_week": "2026-W48",
   "boss": {
     "name": "👹 Dependency Demon",
     "max_hp": 1000,
-    "hp": 888,
+    "hp": 838,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1092,7 +1103,8 @@
     "2026-11-21",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 2,

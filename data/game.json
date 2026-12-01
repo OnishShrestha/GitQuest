@@ -2,20 +2,20 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 67,
-    "xp": 6675,
-    "gold": 5335,
-    "streak": 3,
-    "days_active": 73,
+    "level": 68,
+    "xp": 6725,
+    "gold": 5435,
+    "streak": 4,
+    "days_active": 74,
     "days_skipped": 24,
-    "quests_completed": 73
+    "quests_completed": 74
   },
   "attributes": {
     "strength": 15,
     "intelligence": 1,
     "defense": 20,
     "speed": 15,
-    "knowledge": 27
+    "knowledge": 28
   },
   "stats": {
     "quests_completed": 0,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 162
+    "boss_damage": 25
   },
   "inventory": [
     {
@@ -105,6 +105,11 @@
       "name": "👑 Crown of Commits",
       "rarity": "Legendary",
       "value": 1000
+    },
+    {
+      "name": "💎 Git Crystal",
+      "rarity": "Rare",
+      "value": 250
     },
     {
       "name": "💎 Git Crystal",
@@ -1078,16 +1083,28 @@
       "gold": 60,
       "boss_damage": 50,
       "attribute": "defense"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "active",
+      "event": "🎁 Treasure Found",
+      "type": null,
+      "description": "You discovered a hidden Git Crystal.",
+      "xp": 50,
+      "gold": 100,
+      "boss_damage": 25,
+      "attribute": "knowledge",
+      "treasure": "💎 Git Crystal"
     }
   ],
-  "boss_week": "2026-W48",
+  "boss_week": "2026-W49",
   "boss": {
-    "name": "👹 Dependency Demon",
-    "max_hp": 1000,
-    "hp": 838,
+    "name": "🐍 Bug Serpent",
+    "max_hp": 1250,
+    "hp": 1225,
     "defeated": false,
-    "generation": 1,
-    "generation_label": "1st"
+    "generation": 3,
+    "generation_label": "3rd"
   },
   "hidden_achievement_checks": [
     "2026-11-07",
@@ -1104,10 +1121,11 @@
     "2026-11-25",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-01"
   ],
   "boss_generations": {
-    "🐍 Bug Serpent": 2,
+    "🐍 Bug Serpent": 3,
     "👹 Dependency Demon": 1
   },
   "boss_history": []

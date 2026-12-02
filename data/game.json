@@ -2,19 +2,19 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 68,
-    "xp": 6725,
-    "gold": 5435,
-    "streak": 4,
-    "days_active": 74,
+    "level": 69,
+    "xp": 6850,
+    "gold": 5515,
+    "streak": 5,
+    "days_active": 75,
     "days_skipped": 24,
-    "quests_completed": 74
+    "quests_completed": 75
   },
   "attributes": {
     "strength": 15,
     "intelligence": 1,
     "defense": 20,
-    "speed": 15,
+    "speed": 16,
     "knowledge": 28
   },
   "stats": {
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 25
+    "boss_damage": 87
   },
   "inventory": [
     {
@@ -1095,13 +1095,24 @@
       "boss_damage": 25,
       "attribute": "knowledge",
       "treasure": "💎 Git Crystal"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "active",
+      "event": "⚡ Speed Trial",
+      "type": null,
+      "description": "The kingdom challenges your automation skills.",
+      "xp": 125,
+      "gold": 80,
+      "boss_damage": 62,
+      "attribute": "speed"
     }
   ],
   "boss_week": "2026-W49",
   "boss": {
     "name": "🐍 Bug Serpent",
     "max_hp": 1250,
-    "hp": 1225,
+    "hp": 1163,
     "defeated": false,
     "generation": 3,
     "generation_label": "3rd"
@@ -1122,7 +1133,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

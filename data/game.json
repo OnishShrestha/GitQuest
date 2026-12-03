@@ -2,16 +2,16 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 69,
-    "xp": 6850,
-    "gold": 5515,
-    "streak": 5,
-    "days_active": 75,
+    "level": 70,
+    "xp": 6950,
+    "gold": 5565,
+    "streak": 6,
+    "days_active": 76,
     "days_skipped": 24,
-    "quests_completed": 75
+    "quests_completed": 76
   },
   "attributes": {
-    "strength": 15,
+    "strength": 16,
     "intelligence": 1,
     "defense": 20,
     "speed": 16,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 87
+    "boss_damage": 137
   },
   "inventory": [
     {
@@ -1106,13 +1106,24 @@
       "gold": 80,
       "boss_damage": 62,
       "attribute": "speed"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "active",
+      "event": "🐛 Bug Ambush",
+      "type": null,
+      "description": "A Bug Goblin attacked the kingdom!",
+      "xp": 100,
+      "gold": 50,
+      "boss_damage": 50,
+      "attribute": "strength"
     }
   ],
   "boss_week": "2026-W49",
   "boss": {
     "name": "🐍 Bug Serpent",
     "max_hp": 1250,
-    "hp": 1163,
+    "hp": 1113,
     "defeated": false,
     "generation": 3,
     "generation_label": "3rd"
@@ -1134,7 +1145,8 @@
     "2026-11-28",
     "2026-11-29",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

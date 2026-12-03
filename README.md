@@ -1,14 +1,14 @@
 # ⚔️ GitQuest
 
-### 🧙 Onish — Level 69
+### 🧙 Onish — Level 70
 
-**XP:** `6850`
+**XP:** `6950`
 
 `█████░░░░░`
 
-**💰 Gold:** 5515
+**💰 Gold:** 5565
 
-**🔥 Current Streak:** 5 days
+**🔥 Current Streak:** 6 days
 
 ---
 
@@ -16,8 +16,8 @@
 
 | Statistic | Value |
 |---|---:|
-| ⚔️ Quests Completed | 75 |
-| 📅 Active Days | 75 |
+| ⚔️ Quests Completed | 76 |
+| 📅 Active Days | 76 |
 | 🌙 Rest Days | 24 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
@@ -30,9 +30,9 @@
 
 ### 🐍 Bug Serpent
 
-HP: `1163/1250`
+HP: `1113/1250`
 
-`█████████░`
+`████████░░`
 
 Status:
 
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-03 — 🐛 Bug Ambush (+100 XP)
 - 2026-12-02 — ⚡ Speed Trial (+125 XP)
 - 2026-12-01 — 🎁 Treasure Found (+50 XP)
 - 2026-11-29 — 🧪 Testing Challenge (+100 XP)
 - 2026-11-28 — 🎁 Treasure Found (+50 XP)
-- 2026-11-27 — 🎁 Treasure Found (+50 XP)
 
 ---
 

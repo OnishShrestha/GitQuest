@@ -2,20 +2,20 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 70,
-    "xp": 6950,
-    "gold": 5565,
-    "streak": 6,
-    "days_active": 76,
+    "level": 71,
+    "xp": 7025,
+    "gold": 5640,
+    "streak": 7,
+    "days_active": 77,
     "days_skipped": 24,
-    "quests_completed": 76
+    "quests_completed": 77
   },
   "attributes": {
     "strength": 16,
     "intelligence": 1,
     "defense": 20,
     "speed": 16,
-    "knowledge": 28
+    "knowledge": 29
   },
   "stats": {
     "quests_completed": 0,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 137
+    "boss_damage": 174
   },
   "inventory": [
     {
@@ -1117,13 +1117,24 @@
       "gold": 50,
       "boss_damage": 50,
       "attribute": "strength"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "active",
+      "event": "📚 Ancient Knowledge",
+      "type": null,
+      "description": "You discovered forgotten documentation.",
+      "xp": 75,
+      "gold": 75,
+      "boss_damage": 37,
+      "attribute": "knowledge"
     }
   ],
   "boss_week": "2026-W49",
   "boss": {
     "name": "🐍 Bug Serpent",
     "max_hp": 1250,
-    "hp": 1113,
+    "hp": 1076,
     "defeated": false,
     "generation": 3,
     "generation_label": "3rd"
@@ -1146,7 +1157,8 @@
     "2026-11-29",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

@@ -18,7 +18,7 @@
 |---|---:|
 | ⚔️ Quests Completed | 77 |
 | 📅 Active Days | 77 |
-| 🌙 Rest Days | 25 |
+| 🌙 Rest Days | 26 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
 | 🧪 Tests Added | 0 |
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-06 — 🌙 Rest Day
 - 2026-12-05 — 🌙 Rest Day
 - 2026-12-04 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-03 — 🐛 Bug Ambush (+100 XP)
 - 2026-12-02 — ⚡ Speed Trial (+125 XP)
-- 2026-12-01 — 🎁 Treasure Found (+50 XP)
 
 ---
 

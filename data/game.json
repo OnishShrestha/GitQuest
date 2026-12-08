@@ -2,19 +2,19 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 71,
-    "xp": 7025,
-    "gold": 5640,
-    "streak": 0,
-    "days_active": 77,
+    "level": 72,
+    "xp": 7150,
+    "gold": 5720,
+    "streak": 1,
+    "days_active": 78,
     "days_skipped": 26,
-    "quests_completed": 77
+    "quests_completed": 78
   },
   "attributes": {
     "strength": 16,
     "intelligence": 1,
     "defense": 20,
-    "speed": 16,
+    "speed": 17,
     "knowledge": 29
   },
   "stats": {
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 174
+    "boss_damage": 62
   },
   "inventory": [
     {
@@ -1140,16 +1140,27 @@
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-08",
+      "status": "active",
+      "event": "⚡ Speed Trial",
+      "type": null,
+      "description": "The kingdom challenges your automation skills.",
+      "xp": 125,
+      "gold": 80,
+      "boss_damage": 62,
+      "attribute": "speed"
     }
   ],
-  "boss_week": "2026-W49",
+  "boss_week": "2026-W50",
   "boss": {
-    "name": "🐍 Bug Serpent",
-    "max_hp": 1250,
-    "hp": 1076,
+    "name": "👹 Dependency Demon",
+    "max_hp": 1000,
+    "hp": 938,
     "defeated": false,
-    "generation": 3,
-    "generation_label": "3rd"
+    "generation": 2,
+    "generation_label": "2nd"
   },
   "hidden_achievement_checks": [
     "2026-11-07",
@@ -1170,11 +1181,12 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-08"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,
-    "👹 Dependency Demon": 1
+    "👹 Dependency Demon": 2
   },
   "boss_history": []
 }

@@ -18,7 +18,7 @@
 |---|---:|
 | ⚔️ Quests Completed | 78 |
 | 📅 Active Days | 78 |
-| 🌙 Rest Days | 28 |
+| 🌙 Rest Days | 29 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
 | 🧪 Tests Added | 0 |
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-11 — 🌙 Rest Day
 - 2026-12-10 — 🌙 Rest Day
 - 2026-12-09 — 🌙 Rest Day
 - 2026-12-08 — ⚡ Speed Trial (+125 XP)
 - 2026-12-06 — 🌙 Rest Day
-- 2026-12-05 — 🌙 Rest Day
 
 ---
 

@@ -5,9 +5,9 @@
     "level": 73,
     "xp": 7275,
     "gold": 5800,
-    "streak": 1,
+    "streak": 0,
     "days_active": 79,
-    "days_skipped": 29,
+    "days_skipped": 30,
     "quests_completed": 79
   },
   "attributes": {
@@ -1180,6 +1180,12 @@
       "gold": 80,
       "boss_damage": 62,
       "attribute": "speed"
+    },
+    {
+      "date": "2026-12-13",
+      "status": "rest",
+      "event": "🌙 Rest Day",
+      "description": "The kingdom rests today."
     }
   ],
   "boss_week": "2026-W50",

@@ -8,7 +8,7 @@
 
 **💰 Gold:** 5800
 
-**🔥 Current Streak:** 1 days
+**🔥 Current Streak:** 0 days
 
 ---
 
@@ -18,7 +18,7 @@
 |---|---:|
 | ⚔️ Quests Completed | 79 |
 | 📅 Active Days | 79 |
-| 🌙 Rest Days | 29 |
+| 🌙 Rest Days | 30 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
 | 🧪 Tests Added | 0 |
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-13 — 🌙 Rest Day
 - 2026-12-12 — ⚡ Speed Trial (+125 XP)
 - 2026-12-11 — 🌙 Rest Day
 - 2026-12-10 — 🌙 Rest Day
 - 2026-12-09 — 🌙 Rest Day
-- 2026-12-08 — ⚡ Speed Trial (+125 XP)
 
 ---
 

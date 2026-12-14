@@ -2,16 +2,16 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 73,
-    "xp": 7275,
-    "gold": 5800,
-    "streak": 0,
-    "days_active": 79,
+    "level": 74,
+    "xp": 7375,
+    "gold": 5850,
+    "streak": 1,
+    "days_active": 80,
     "days_skipped": 30,
-    "quests_completed": 79
+    "quests_completed": 80
   },
   "attributes": {
-    "strength": 16,
+    "strength": 17,
     "intelligence": 1,
     "defense": 20,
     "speed": 18,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 124
+    "boss_damage": 50
   },
   "inventory": [
     {
@@ -115,6 +115,11 @@
       "name": "💎 Git Crystal",
       "rarity": "Rare",
       "value": 250
+    },
+    {
+      "name": "🧪 XP Potion",
+      "rarity": "Common",
+      "value": 100
     }
   ],
   "achievements": [],
@@ -1186,16 +1191,28 @@
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-14",
+      "status": "active",
+      "event": "🐛 Bug Ambush",
+      "type": null,
+      "description": "A Bug Goblin attacked the kingdom!",
+      "xp": 100,
+      "gold": 50,
+      "boss_damage": 50,
+      "attribute": "strength",
+      "treasure": "🧪 XP Potion"
     }
   ],
-  "boss_week": "2026-W50",
+  "boss_week": "2026-W51",
   "boss": {
-    "name": "👹 Dependency Demon",
-    "max_hp": 1000,
-    "hp": 876,
+    "name": "🧟 Test Zombie",
+    "max_hp": 750,
+    "hp": 700,
     "defeated": false,
-    "generation": 2,
-    "generation_label": "2nd"
+    "generation": 1,
+    "generation_label": "1st"
   },
   "hidden_achievement_checks": [
     "2026-11-07",
@@ -1218,11 +1235,13 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-08",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-14"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,
-    "👹 Dependency Demon": 2
+    "👹 Dependency Demon": 2,
+    "🧟 Test Zombie": 1
   },
   "boss_history": []
 }

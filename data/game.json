@@ -3,19 +3,19 @@
     "name": "Onish",
     "class": "Warrior",
     "level": 76,
-    "xp": 7500,
-    "gold": 5930,
-    "streak": 2,
-    "days_active": 81,
+    "xp": 7575,
+    "gold": 6005,
+    "streak": 3,
+    "days_active": 82,
     "days_skipped": 30,
-    "quests_completed": 81
+    "quests_completed": 82
   },
   "attributes": {
     "strength": 17,
     "intelligence": 1,
     "defense": 20,
     "speed": 19,
-    "knowledge": 29
+    "knowledge": 30
   },
   "stats": {
     "quests_completed": 0,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 112
+    "boss_damage": 149
   },
   "inventory": [
     {
@@ -1214,13 +1214,24 @@
       "gold": 80,
       "boss_damage": 62,
       "attribute": "speed"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "active",
+      "event": "📚 Ancient Knowledge",
+      "type": null,
+      "description": "You discovered forgotten documentation.",
+      "xp": 75,
+      "gold": 75,
+      "boss_damage": 37,
+      "attribute": "knowledge"
     }
   ],
   "boss_week": "2026-W51",
   "boss": {
     "name": "🧟 Test Zombie",
     "max_hp": 750,
-    "hp": 638,
+    "hp": 601,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1248,7 +1259,8 @@
     "2026-12-08",
     "2026-12-12",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

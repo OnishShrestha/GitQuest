@@ -2,19 +2,19 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 78,
-    "xp": 7700,
-    "gold": 6085,
-    "streak": 4,
-    "days_active": 83,
+    "level": 79,
+    "xp": 7825,
+    "gold": 6165,
+    "streak": 5,
+    "days_active": 84,
     "days_skipped": 30,
-    "quests_completed": 83
+    "quests_completed": 84
   },
   "attributes": {
     "strength": 17,
     "intelligence": 1,
     "defense": 20,
-    "speed": 20,
+    "speed": 21,
     "knowledge": 30
   },
   "stats": {
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 211
+    "boss_damage": 273
   },
   "inventory": [
     {
@@ -1236,13 +1236,24 @@
       "gold": 80,
       "boss_damage": 62,
       "attribute": "speed"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "active",
+      "event": "⚡ Speed Trial",
+      "type": null,
+      "description": "The kingdom challenges your automation skills.",
+      "xp": 125,
+      "gold": 80,
+      "boss_damage": 62,
+      "attribute": "speed"
     }
   ],
   "boss_week": "2026-W51",
   "boss": {
     "name": "🧟 Test Zombie",
     "max_hp": 750,
-    "hp": 539,
+    "hp": 477,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1272,7 +1283,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

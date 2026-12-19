@@ -2,16 +2,16 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 79,
-    "xp": 7825,
-    "gold": 6165,
-    "streak": 5,
-    "days_active": 84,
+    "level": 80,
+    "xp": 7925,
+    "gold": 6215,
+    "streak": 6,
+    "days_active": 85,
     "days_skipped": 30,
-    "quests_completed": 84
+    "quests_completed": 85
   },
   "attributes": {
-    "strength": 17,
+    "strength": 18,
     "intelligence": 1,
     "defense": 20,
     "speed": 21,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 273
+    "boss_damage": 323
   },
   "inventory": [
     {
@@ -120,6 +120,11 @@
       "name": "🧪 XP Potion",
       "rarity": "Common",
       "value": 100
+    },
+    {
+      "name": "🐉 Dragon Scale",
+      "rarity": "Epic",
+      "value": 500
     }
   ],
   "achievements": [],
@@ -1247,13 +1252,25 @@
       "gold": 80,
       "boss_damage": 62,
       "attribute": "speed"
+    },
+    {
+      "date": "2026-12-19",
+      "status": "active",
+      "event": "🐛 Bug Ambush",
+      "type": null,
+      "description": "A Bug Goblin attacked the kingdom!",
+      "xp": 100,
+      "gold": 50,
+      "boss_damage": 50,
+      "attribute": "strength",
+      "treasure": "🐉 Dragon Scale"
     }
   ],
   "boss_week": "2026-W51",
   "boss": {
     "name": "🧟 Test Zombie",
     "max_hp": 750,
-    "hp": 477,
+    "hp": 427,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1284,7 +1301,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

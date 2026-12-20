@@ -5,9 +5,9 @@
     "level": 80,
     "xp": 7925,
     "gold": 6215,
-    "streak": 6,
+    "streak": 0,
     "days_active": 85,
-    "days_skipped": 30,
+    "days_skipped": 31,
     "quests_completed": 85
   },
   "attributes": {
@@ -1264,6 +1264,12 @@
       "boss_damage": 50,
       "attribute": "strength",
       "treasure": "🐉 Dragon Scale"
+    },
+    {
+      "date": "2026-12-20",
+      "status": "rest",
+      "event": "🌙 Rest Day",
+      "description": "The kingdom rests today."
     }
   ],
   "boss_week": "2026-W51",

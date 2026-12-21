@@ -2,20 +2,20 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 80,
-    "xp": 7925,
-    "gold": 6215,
-    "streak": 0,
-    "days_active": 85,
+    "level": 81,
+    "xp": 8000,
+    "gold": 6290,
+    "streak": 1,
+    "days_active": 86,
     "days_skipped": 31,
-    "quests_completed": 85
+    "quests_completed": 86
   },
   "attributes": {
     "strength": 18,
     "intelligence": 1,
     "defense": 20,
     "speed": 21,
-    "knowledge": 30
+    "knowledge": 31
   },
   "stats": {
     "quests_completed": 0,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 323
+    "boss_damage": 37
   },
   "inventory": [
     {
@@ -1270,13 +1270,24 @@
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-21",
+      "status": "active",
+      "event": "📚 Ancient Knowledge",
+      "type": null,
+      "description": "You discovered forgotten documentation.",
+      "xp": 75,
+      "gold": 75,
+      "boss_damage": 37,
+      "attribute": "knowledge"
     }
   ],
-  "boss_week": "2026-W51",
+  "boss_week": "2026-W52",
   "boss": {
-    "name": "🧟 Test Zombie",
-    "max_hp": 750,
-    "hp": 427,
+    "name": "🐉 README Dragon",
+    "max_hp": 500,
+    "hp": 463,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1308,12 +1319,14 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-21"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,
     "👹 Dependency Demon": 2,
-    "🧟 Test Zombie": 1
+    "🧟 Test Zombie": 1,
+    "🐉 README Dragon": 1
   },
   "boss_history": []
 }

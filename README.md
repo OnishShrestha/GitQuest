@@ -1,14 +1,14 @@
 # ⚔️ GitQuest
 
-### 🧙 Onish — Level 80
+### 🧙 Onish — Level 81
 
-**XP:** `7925`
+**XP:** `8000`
 
-`██░░░░░░░░`
+`░░░░░░░░░░`
 
-**💰 Gold:** 6215
+**💰 Gold:** 6290
 
-**🔥 Current Streak:** 0 days
+**🔥 Current Streak:** 1 days
 
 ---
 
@@ -16,8 +16,8 @@
 
 | Statistic | Value |
 |---|---:|
-| ⚔️ Quests Completed | 85 |
-| 📅 Active Days | 85 |
+| ⚔️ Quests Completed | 86 |
+| 📅 Active Days | 86 |
 | 🌙 Rest Days | 31 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
@@ -28,11 +28,11 @@
 
 ## 🐉 Weekly Boss
 
-### 🧟 Test Zombie
+### 🐉 README Dragon
 
-HP: `427/750`
+HP: `463/500`
 
-`█████░░░░░`
+`█████████░`
 
 Status:
 
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-21 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-20 — 🌙 Rest Day
 - 2026-12-19 — 🐛 Bug Ambush (+100 XP)
 - 2026-12-18 — ⚡ Speed Trial (+125 XP)
 - 2026-12-17 — ⚡ Speed Trial (+125 XP)
-- 2026-12-16 — 📚 Ancient Knowledge (+75 XP)
 
 ---
 

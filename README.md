@@ -2,13 +2,13 @@
 
 ### 🧙 Onish — Level 81
 
-**XP:** `8000`
+**XP:** `8075`
 
-`░░░░░░░░░░`
+`███████░░░`
 
-**💰 Gold:** 6290
+**💰 Gold:** 6365
 
-**🔥 Current Streak:** 1 days
+**🔥 Current Streak:** 2 days
 
 ---
 
@@ -16,8 +16,8 @@
 
 | Statistic | Value |
 |---|---:|
-| ⚔️ Quests Completed | 86 |
-| 📅 Active Days | 86 |
+| ⚔️ Quests Completed | 87 |
+| 📅 Active Days | 87 |
 | 🌙 Rest Days | 31 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
@@ -30,9 +30,9 @@
 
 ### 🐉 README Dragon
 
-HP: `463/500`
+HP: `426/500`
 
-`█████████░`
+`████████░░`
 
 Status:
 
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-22 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-21 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-20 — 🌙 Rest Day
 - 2026-12-19 — 🐛 Bug Ambush (+100 XP)
 - 2026-12-18 — ⚡ Speed Trial (+125 XP)
-- 2026-12-17 — ⚡ Speed Trial (+125 XP)
 
 ---
 

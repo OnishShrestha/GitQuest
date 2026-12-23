@@ -8,7 +8,7 @@
 
 **💰 Gold:** 6365
 
-**🔥 Current Streak:** 2 days
+**🔥 Current Streak:** 0 days
 
 ---
 
@@ -18,7 +18,7 @@
 |---|---:|
 | ⚔️ Quests Completed | 87 |
 | 📅 Active Days | 87 |
-| 🌙 Rest Days | 31 |
+| 🌙 Rest Days | 32 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
 | 🧪 Tests Added | 0 |
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-23 — 🌙 Rest Day
 - 2026-12-22 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-21 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-20 — 🌙 Rest Day
 - 2026-12-19 — 🐛 Bug Ambush (+100 XP)
-- 2026-12-18 — ⚡ Speed Trial (+125 XP)
 
 ---
 

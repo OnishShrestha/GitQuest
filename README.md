@@ -18,7 +18,7 @@
 |---|---:|
 | ⚔️ Quests Completed | 87 |
 | 📅 Active Days | 87 |
-| 🌙 Rest Days | 32 |
+| 🌙 Rest Days | 33 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
 | 🧪 Tests Added | 0 |
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-24 — 🌙 Rest Day
 - 2026-12-23 — 🌙 Rest Day
 - 2026-12-22 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-21 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-20 — 🌙 Rest Day
-- 2026-12-19 — 🐛 Bug Ambush (+100 XP)
 
 ---
 

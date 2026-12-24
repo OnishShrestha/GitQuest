@@ -7,7 +7,7 @@
     "gold": 6365,
     "streak": 0,
     "days_active": 87,
-    "days_skipped": 32,
+    "days_skipped": 33,
     "quests_completed": 87
   },
   "attributes": {
@@ -1295,6 +1295,12 @@
     },
     {
       "date": "2026-12-23",
+      "status": "rest",
+      "event": "🌙 Rest Day",
+      "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-24",
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."

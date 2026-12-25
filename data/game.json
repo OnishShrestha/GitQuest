@@ -2,20 +2,20 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 81,
-    "xp": 8075,
-    "gold": 6365,
-    "streak": 0,
-    "days_active": 87,
+    "level": 82,
+    "xp": 8150,
+    "gold": 6440,
+    "streak": 1,
+    "days_active": 88,
     "days_skipped": 33,
-    "quests_completed": 87
+    "quests_completed": 88
   },
   "attributes": {
     "strength": 18,
     "intelligence": 1,
     "defense": 20,
     "speed": 21,
-    "knowledge": 32
+    "knowledge": 33
   },
   "stats": {
     "quests_completed": 0,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 74
+    "boss_damage": 111
   },
   "inventory": [
     {
@@ -125,6 +125,11 @@
       "name": "🐉 Dragon Scale",
       "rarity": "Epic",
       "value": 500
+    },
+    {
+      "name": "💎 Git Crystal",
+      "rarity": "Rare",
+      "value": 250
     }
   ],
   "achievements": [],
@@ -1304,13 +1309,25 @@
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-25",
+      "status": "active",
+      "event": "📚 Ancient Knowledge",
+      "type": null,
+      "description": "You discovered forgotten documentation.",
+      "xp": 75,
+      "gold": 75,
+      "boss_damage": 37,
+      "attribute": "knowledge",
+      "treasure": "💎 Git Crystal"
     }
   ],
   "boss_week": "2026-W52",
   "boss": {
     "name": "🐉 README Dragon",
     "max_hp": 500,
-    "hp": 426,
+    "hp": 389,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1344,7 +1361,8 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

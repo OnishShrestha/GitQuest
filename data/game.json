@@ -2,16 +2,16 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 82,
-    "xp": 8150,
-    "gold": 6440,
-    "streak": 1,
-    "days_active": 88,
+    "level": 83,
+    "xp": 8250,
+    "gold": 6490,
+    "streak": 2,
+    "days_active": 89,
     "days_skipped": 33,
-    "quests_completed": 88
+    "quests_completed": 89
   },
   "attributes": {
-    "strength": 18,
+    "strength": 19,
     "intelligence": 1,
     "defense": 20,
     "speed": 21,
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 111
+    "boss_damage": 161
   },
   "inventory": [
     {
@@ -1321,13 +1321,24 @@
       "boss_damage": 37,
       "attribute": "knowledge",
       "treasure": "💎 Git Crystal"
+    },
+    {
+      "date": "2026-12-26",
+      "status": "active",
+      "event": "🐛 Bug Ambush",
+      "type": null,
+      "description": "A Bug Goblin attacked the kingdom!",
+      "xp": 100,
+      "gold": 50,
+      "boss_damage": 50,
+      "attribute": "strength"
     }
   ],
   "boss_week": "2026-W52",
   "boss": {
     "name": "🐉 README Dragon",
     "max_hp": 500,
-    "hp": 389,
+    "hp": 339,
     "defeated": false,
     "generation": 1,
     "generation_label": "1st"
@@ -1362,7 +1373,8 @@
     "2026-12-19",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

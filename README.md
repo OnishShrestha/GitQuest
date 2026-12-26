@@ -1,14 +1,14 @@
 # ⚔️ GitQuest
 
-### 🧙 Onish — Level 82
+### 🧙 Onish — Level 83
 
-**XP:** `8150`
+**XP:** `8250`
 
 `█████░░░░░`
 
-**💰 Gold:** 6440
+**💰 Gold:** 6490
 
-**🔥 Current Streak:** 1 days
+**🔥 Current Streak:** 2 days
 
 ---
 
@@ -16,8 +16,8 @@
 
 | Statistic | Value |
 |---|---:|
-| ⚔️ Quests Completed | 88 |
-| 📅 Active Days | 88 |
+| ⚔️ Quests Completed | 89 |
+| 📅 Active Days | 89 |
 | 🌙 Rest Days | 33 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
@@ -30,9 +30,9 @@
 
 ### 🐉 README Dragon
 
-HP: `389/500`
+HP: `339/500`
 
-`███████░░░`
+`██████░░░░`
 
 Status:
 
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-26 — 🐛 Bug Ambush (+100 XP)
 - 2026-12-25 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-24 — 🌙 Rest Day
 - 2026-12-23 — 🌙 Rest Day
 - 2026-12-22 — 📚 Ancient Knowledge (+75 XP)
-- 2026-12-21 — 📚 Ancient Knowledge (+75 XP)
 
 ---
 

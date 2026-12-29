@@ -18,7 +18,7 @@
 |---|---:|
 | ⚔️ Quests Completed | 89 |
 | 📅 Active Days | 89 |
-| 🌙 Rest Days | 34 |
+| 🌙 Rest Days | 35 |
 | 🐛 Bugs Defeated | 0 |
 | 📚 Docs Improved | 0 |
 | 🧪 Tests Added | 0 |
@@ -30,9 +30,9 @@
 
 ### 🐉 README Dragon
 
-HP: `339/500`
+HP: `500/500`
 
-`██████░░░░`
+`██████████`
 
 Status:
 
@@ -48,11 +48,11 @@ Status:
 
 ## 📜 Recent Adventures
 
+- 2026-12-29 — 🌙 Rest Day
 - 2026-12-27 — 🌙 Rest Day
 - 2026-12-26 — 🐛 Bug Ambush (+100 XP)
 - 2026-12-25 — 📚 Ancient Knowledge (+75 XP)
 - 2026-12-24 — 🌙 Rest Day
-- 2026-12-23 — 🌙 Rest Day
 
 ---
 

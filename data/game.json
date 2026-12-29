@@ -7,7 +7,7 @@
     "gold": 6490,
     "streak": 0,
     "days_active": 89,
-    "days_skipped": 34,
+    "days_skipped": 35,
     "quests_completed": 89
   },
   "attributes": {
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 161
+    "boss_damage": 0
   },
   "inventory": [
     {
@@ -1338,16 +1338,22 @@
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-29",
+      "status": "rest",
+      "event": "🌙 Rest Day",
+      "description": "The kingdom rests today."
     }
   ],
-  "boss_week": "2026-W52",
+  "boss_week": "2026-W53",
   "boss": {
     "name": "🐉 README Dragon",
     "max_hp": 500,
-    "hp": 339,
+    "hp": 500,
     "defeated": false,
-    "generation": 1,
-    "generation_label": "1st"
+    "generation": 2,
+    "generation_label": "2nd"
   },
   "hidden_achievement_checks": [
     "2026-11-07",
@@ -1386,7 +1392,7 @@
     "🐍 Bug Serpent": 3,
     "👹 Dependency Demon": 2,
     "🧟 Test Zombie": 1,
-    "🐉 README Dragon": 1
+    "🐉 README Dragon": 2
   },
   "boss_history": []
 }

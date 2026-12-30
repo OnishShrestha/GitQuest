@@ -2,18 +2,18 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 83,
-    "xp": 8250,
-    "gold": 6490,
-    "streak": 0,
-    "days_active": 89,
+    "level": 84,
+    "xp": 8350,
+    "gold": 6550,
+    "streak": 1,
+    "days_active": 90,
     "days_skipped": 35,
-    "quests_completed": 89
+    "quests_completed": 90
   },
   "attributes": {
     "strength": 19,
     "intelligence": 1,
-    "defense": 20,
+    "defense": 21,
     "speed": 21,
     "knowledge": 33
   },
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 0
+    "boss_damage": 50
   },
   "inventory": [
     {
@@ -1344,13 +1344,24 @@
       "status": "rest",
       "event": "🌙 Rest Day",
       "description": "The kingdom rests today."
+    },
+    {
+      "date": "2026-12-30",
+      "status": "active",
+      "event": "🧪 Testing Challenge",
+      "type": null,
+      "description": "A Test Zombie appeared in the testing caverns.",
+      "xp": 100,
+      "gold": 60,
+      "boss_damage": 50,
+      "attribute": "defense"
     }
   ],
   "boss_week": "2026-W53",
   "boss": {
     "name": "🐉 README Dragon",
     "max_hp": 500,
-    "hp": 500,
+    "hp": 450,
     "defeated": false,
     "generation": 2,
     "generation_label": "2nd"
@@ -1386,7 +1397,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-30"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

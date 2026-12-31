@@ -2,19 +2,19 @@
   "player": {
     "name": "Onish",
     "class": "Warrior",
-    "level": 84,
-    "xp": 8350,
-    "gold": 6550,
-    "streak": 1,
-    "days_active": 90,
+    "level": 85,
+    "xp": 8475,
+    "gold": 6630,
+    "streak": 2,
+    "days_active": 91,
     "days_skipped": 35,
-    "quests_completed": 90
+    "quests_completed": 91
   },
   "attributes": {
     "strength": 19,
     "intelligence": 1,
     "defense": 21,
-    "speed": 21,
+    "speed": 22,
     "knowledge": 33
   },
   "stats": {
@@ -23,7 +23,7 @@
     "docs_improved": 0,
     "tests_added": 0,
     "treasures_found": 0,
-    "boss_damage": 50
+    "boss_damage": 112
   },
   "inventory": [
     {
@@ -125,6 +125,11 @@
       "name": "🐉 Dragon Scale",
       "rarity": "Epic",
       "value": 500
+    },
+    {
+      "name": "💎 Git Crystal",
+      "rarity": "Rare",
+      "value": 250
     },
     {
       "name": "💎 Git Crystal",
@@ -1355,13 +1360,25 @@
       "gold": 60,
       "boss_damage": 50,
       "attribute": "defense"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "active",
+      "event": "⚡ Speed Trial",
+      "type": null,
+      "description": "The kingdom challenges your automation skills.",
+      "xp": 125,
+      "gold": 80,
+      "boss_damage": 62,
+      "attribute": "speed",
+      "treasure": "💎 Git Crystal"
     }
   ],
   "boss_week": "2026-W53",
   "boss": {
     "name": "🐉 README Dragon",
     "max_hp": 500,
-    "hp": 450,
+    "hp": 388,
     "defeated": false,
     "generation": 2,
     "generation_label": "2nd"
@@ -1398,7 +1415,8 @@
     "2026-12-22",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "boss_generations": {
     "🐍 Bug Serpent": 3,

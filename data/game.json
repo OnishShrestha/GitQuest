@@ -5,9 +5,9 @@
     "level": 85,
     "xp": 8475,
     "gold": 6630,
-    "streak": 2,
+    "streak": 0,
     "days_active": 91,
-    "days_skipped": 35,
+    "days_skipped": 36,
     "quests_completed": 91
   },
   "attributes": {
@@ -1372,6 +1372,12 @@
       "boss_damage": 62,
       "attribute": "speed",
       "treasure": "💎 Git Crystal"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "rest",
+      "event": "🌙 Rest Day",
+      "description": "The kingdom rests today."
     }
   ],
   "boss_week": "2026-W53",
